@@ -1,0 +1,19 @@
+{
+  "name": "opencode-vision-proxy",
+  "version": "1.0.0",
+  "description": "Vision proxy plugin for OpenCode - enables text-only models to analyze images via a separate vision model",
+  "type": "module",
+  "main": "index.js",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "vision",
+    "image",
+    "proxy",
+    "multimodal"
+  ],
+  "dependencies": {
+    "@opencode-ai/plugin": "latest",
+    "zod": "^3.22.4"
+  }
+}
