@@ -1,5 +1,7 @@
 # opencode-vision-proxy
 
+English | [简体中文](./README.zh-CN.md)
+
 An [OpenCode](https://opencode.ai) plugin that gives **text-only models** the ability to "see" images by routing vision tasks to a **separate vision-capable model** — without interrupting your development workflow.
 
 ## The Problem
